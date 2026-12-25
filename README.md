@@ -1,6 +1,12 @@
-# Witcher 3 Native SD Launcher
+<p align="center">
+  <img src="res/mipmap-xxxhdpi/ic_launcher.png" alt="Witcher 3 Native SD Launcher Icon" width="128" />
+</p>
 
-A standalone companion launcher for the **unmodified official** `Witcher 3 - Native` Android app (`dev.ess.witcher3native`) that lets you keep your game `.nsp` files, Switch keys, and optional `Lossless.dll` on any microSD card folder via `LARECOMP_DATA_ROOT` — without root, Shizuku, frontends, or APK modification.
+<h1 align="center">Witcher 3 Native SD Launcher</h1>
+
+<p align="center">
+  A standalone companion launcher for the <strong>unmodified official</strong> <code>Witcher 3 - Native</code> Android app (<code>dev.ess.witcher3native</code>) that lets you keep your game <code>.nsp</code> files, Switch keys, and optional <code>Lossless.dll</code> on any microSD card folder via <code>LARECOMP_DATA_ROOT</code> — without root, Shizuku, frontends, or APK modification.
+</p>
 
 - **Package:** `dev.custom.witcher3nativesdlauncher`
 - **App label:** `Witcher 3 Native SD`
@@ -8,11 +14,19 @@ A standalone companion launcher for the **unmodified official** `Witcher 3 - Nat
 
 ---
 
+## Screenshot
+
+<p align="center">
+  <img src="docs/screenshot.png" alt="Witcher 3 Native SD Launcher Screenshot" width="360" />
+</p>
+
+---
+
 ## How It Works
 
 1. You select the folder on your microSD card (or internal storage) that contains your `.nsp` files and `prod.keys` (plus optional `title.keys` and `Lossless.dll`).
 2. The launcher parses the NSP/NCA metadata in place, extracts only the small `ExeFS` (~50 MB) to `<dataRoot>/extracted/exefs/`, and writes `<dataRoot>/extracted/pkg.cfg` pointing directly to your `.nsp` files — **no 30+ GB RomFS extraction required**.
-3. When you tap **Launch Witcher 3**, it starts the unmodified `dev.ess.witcher3native/.Witcher3NativeActivity` with the `env` extra set to `LARECOMP_DATA_ROOT=<dataRoot>`.
+3. When you tap **Launch Witcher 3 Native**, it starts the unmodified `dev.ess.witcher3native/.Witcher3NativeActivity` with the `env` extra set to `LARECOMP_DATA_ROOT=<dataRoot>`.
 
 Because the official APK is never modified or re-signed, its built-in signature integrity check stays completely intact.
 
@@ -48,8 +62,8 @@ Because the official APK is never modified or re-signed, its built-in signature 
 2. Put your Witcher 3 `.nsp` files, `prod.keys` (and optional `title.keys` / compatible `Lossless.dll`) into a folder on your microSD card.
 3. Open **Witcher 3 Native SD** and grant **All Files Access** when prompted.
 4. Select your NSP folder (and adjust `LARECOMP_DATA_ROOT` if desired).
-5. Tap **Setup** to generate `extracted/pkg.cfg` and `extracted/exefs/` (and copy `Lossless.dll` if present).
-6. Tap **Launch Witcher 3**.
+5. Tap **Set Up Game Files** to generate `extracted/pkg.cfg` and `extracted/exefs/` (and copy `Lossless.dll` if present).
+6. Tap **Launch Witcher 3 Native**.
 
 ---
 
@@ -86,6 +100,8 @@ Output APK: `dist\Witcher3NativeSDLauncher.apk`
 ```text
 ├── AndroidManifest.xml
 ├── build.ps1
+├── docs/
+│   └── screenshot.png
 ├── res/
 │   ├── mipmap-xxxhdpi/ic_launcher.png
 │   ├── values/                  # Default English strings & theme
