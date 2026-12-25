@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_configure_short">設定</string>
+    <string name="shortcut_configure_long">ランチャー設定を開く</string>
+
+    <string name="header_title">Witcher 3 Native SD Launcher</string>
+    <string name="header_subtitle">SD カードの任意のフォルダから Witcher 3 Native を起動</string>
+
+    <string name="banner_launching">Witcher 3 Native を起動中…</string>
+    <string name="banner_autolaunch_countdown">1.2 秒後に自動起動…</string>
+    <string name="btn_cancel_configure">キャンセル / 設定</string>
+
+    <string name="section_status">ステータス</string>
+    <string name="section_folders">フォルダ</string>
+    <string name="section_actions">操作</string>
+    <string name="section_log">ログ</string>
+
+    <string name="status_app_installed">Witcher 3 Native：インストール済み</string>
+    <string name="status_app_not_installed">Witcher 3 Native：未インストール (%1$s)</string>
+    <string name="status_perm_granted">全ファイルアクセス：許可済み</string>
+    <string name="status_perm_required">全ファイルアクセス：SD カードの NSP 読み取りに必要</string>
+    <string name="btn_grant_perm">全ファイルアクセスを許可</string>
+
+    <string name="status_data_invalid">データフォルダが無効です（/ で始まり、空白やカンマを含めないでください）</string>
+    <string name="status_setup_pick_first">ゲーム設定：先にフォルダを選択してください</string>
+    <string name="status_setup_not_ready">ゲーム設定：未設定です。</string>
+    <string name="status_setup_missing_base">ゲーム設定：pkg.cfg に本体の項目がありません。</string>
+    <string name="status_setup_read_error">ゲーム設定：pkg.cfg を読み取れません：%1$s</string>
+    <string name="status_setup_ready">ゲーム設定：準備完了（%1$s：%2$s）</string>
+    <string name="status_part_configured">設定済み</string>
+    <string name="status_part_base">本体</string>
+    <string name="status_part_update">アップデート</string>
+    <string name="status_part_dlc">DLC %1$d 件</string>
+    <string name="status_part_lossless">Lossless.dll</string>
+    <string name="status_missing_nsp_warn">警告：%1$d 件の NSP パスにアクセスできません</string>
+
+    <string name="label_nsp_folder">NSP・キーフォルダ</string>
+    <string name="nsp_not_selected">（未選択）</string>
+    <string name="btn_pick_folder">フォルダを選択（SD カード / ストレージ）</string>
+    <string name="btn_edit_path">パスを編集</string>
+    <string name="label_data_folder">データフォルダ（LARECOMP_DATA_ROOT）</string>
+    <string name="hint_data_folder">約 50 MB を保存（exefs、pkg.cfg、セーブ）。空白やカンマは使用不可。</string>
+
+    <string name="btn_setup">ゲームファイルをセットアップ</string>
+    <string name="btn_setting_up">セットアップ中…</string>
+    <string name="btn_launch">Witcher 3 Native を起動</string>
+    <string name="cb_autolaunch">起動時に自動でゲームを開始（アイコン長押し → 設定 で変更可）</string>
+
+    <string name="dialog_edit_nsp_title">NSP・キーフォルダのパスを入力</string>
+    <string name="btn_save">保存</string>
+    <string name="btn_cancel">キャンセル</string>
+
+    <string name="log_initial">準備完了。.nsp ファイルと prod.keys を含むフォルダを選択してください。\n</string>
+    <string name="log_autolaunch_cancelled">自動起動をキャンセルしました。</string>
+    <string name="log_picked_docid">選択した URI docId：%1$s</string>
+    <string name="log_resolve_failed">エラー：パスを解決できませんでした。「パスを編集」で手動入力してください。</string>
+    <string name="log_nsp_set">NSP フォルダを設定：%1$s</string>
+    <string name="log_data_defaulted">データフォルダを初期値に設定：%1$s</string>
+    <string name="log_setup_start">--- セットアップ開始 ---</string>
+    <string name="log_setup_err">エラー：%1$s</string>
+    <string name="log_err_grant_perm">エラー：先に全ファイルアクセスを許可してください。</string>
+    <string name="log_err_pick_folder">エラー：先に NSP・キーフォルダを選択してください。</string>
+    <string name="log_err_data_invalid">エラー：データフォルダは / で始まり、空白やカンマを含められません。</string>
+    <string name="log_err_not_installed">エラー：Witcher 3 Native (%1$s) がインストールされていません。</string>
+    <string name="log_err_run_setup_first">エラー：先に「ゲームファイルをセットアップ」を実行してください（%1$s）。</string>
+    <string name="log_err_picker_open">エラー：フォルダ選択を開けません：%1$s</string>
+    <string name="log_launching">LARECOMP_DATA_ROOT=%1$s で起動中</string>
+    <string name="log_err_launch_failed">エラー：起動に失敗しました：%1$s</string>
+
+    <string name="toast_setup_complete">セットアップ完了！</string>
+    <string name="toast_setup_failed">セットアップ失敗：%1$s</string>
+    <string name="toast_install_first">先に Witcher 3 Native をインストールしてください。</string>
+    <string name="toast_run_setup_first">先にセットアップを実行してください。</string>
+    <string name="toast_launch_failed">起動に失敗しました：%1$s</string>
+    <string name="toast_cannot_open_settings">ストレージ設定を開けません：%1$s</string>
+</resources>

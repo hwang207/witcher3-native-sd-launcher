@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_configure_short">Настройки</string>
+    <string name="shortcut_configure_long">Открыть настройки лаунчера</string>
+
+    <string name="header_title">Witcher 3 Native SD Launcher</string>
+    <string name="header_subtitle">Запуск Witcher 3 Native из любой папки на SD-карте</string>
+
+    <string name="banner_launching">Запуск Witcher 3 Native…</string>
+    <string name="banner_autolaunch_countdown">Автозапуск через 1,2 с…</string>
+    <string name="btn_cancel_configure">Отмена / Настроить</string>
+
+    <string name="section_status">СТАТУС</string>
+    <string name="section_folders">ПАПКИ</string>
+    <string name="section_actions">ДЕЙСТВИЯ</string>
+    <string name="section_log">ЖУРНАЛ</string>
+
+    <string name="status_app_installed">Witcher 3 Native: Установлено</string>
+    <string name="status_app_not_installed">Witcher 3 Native: Не установлено (%1$s)</string>
+    <string name="status_perm_granted">Доступ ко всем файлам: Разрешён</string>
+    <string name="status_perm_required">Доступ ко всем файлам: Требуется для чтения NSP с SD-карты</string>
+    <string name="btn_grant_perm">Разрешить доступ ко всем файлам</string>
+
+    <string name="status_data_invalid">Неверная папка данных (должна начинаться с /, без пробелов и запятых)</string>
+    <string name="status_setup_pick_first">Настройка игры: Сначала выберите папку</string>
+    <string name="status_setup_not_ready">Настройка игры: Ещё не настроено.</string>
+    <string name="status_setup_missing_base">Настройка игры: в pkg.cfg отсутствует базовая игра.</string>
+    <string name="status_setup_read_error">Настройка игры: Не удалось прочитать pkg.cfg: %1$s</string>
+    <string name="status_setup_ready">Настройка игры: Готово (%1$s: %2$s)</string>
+    <string name="status_part_configured">настроено</string>
+    <string name="status_part_base">база</string>
+    <string name="status_part_update">обновление</string>
+    <string name="status_part_dlc">DLC: %1$d</string>
+    <string name="status_part_lossless">Lossless.dll</string>
+    <string name="status_missing_nsp_warn">ВНИМАНИЕ: %1$d путь(и) к NSP сейчас недоступен</string>
+
+    <string name="label_nsp_folder">Папка с NSP и ключами</string>
+    <string name="nsp_not_selected">(не выбрана)</string>
+    <string name="btn_pick_folder">Выбрать папку (SD / Память)</string>
+    <string name="btn_edit_path">Изменить путь</string>
+    <string name="label_data_folder">Папка данных (LARECOMP_DATA_ROOT)</string>
+    <string name="hint_data_folder">Хранит ~50 МБ (exefs, pkg.cfg, сохранения). Без пробелов и запятых.</string>
+
+    <string name="btn_setup">Настроить файлы игры</string>
+    <string name="btn_setting_up">Настройка…</string>
+    <string name="btn_launch">Запустить Witcher 3 Native</string>
+    <string name="cb_autolaunch">Автозапуск при открытии (удерживайте иконку → Настройки)</string>
+
+    <string name="dialog_edit_nsp_title">Введите путь к папке с NSP и ключами</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_cancel">Отмена</string>
+
+    <string name="log_initial">Готово. Выберите папку с файлами .nsp и prod.keys.\n</string>
+    <string name="log_autolaunch_cancelled">Автозапуск отменён.</string>
+    <string name="log_picked_docid">Выбран URI docId: %1$s</string>
+    <string name="log_resolve_failed">ОШИБКА: Не удалось определить путь. Нажмите «Изменить путь».</string>
+    <string name="log_nsp_set">Папка NSP задана: %1$s</string>
+    <string name="log_data_defaulted">Папка данных по умолчанию: %1$s</string>
+    <string name="log_setup_start">--- Начало настройки ---</string>
+    <string name="log_setup_err">ОШИБКА: %1$s</string>
+    <string name="log_err_grant_perm">ОШИБКА: Сначала разрешите доступ ко всем файлам.</string>
+    <string name="log_err_pick_folder">ОШИБКА: Сначала выберите папку с NSP и ключами.</string>
+    <string name="log_err_data_invalid">ОШИБКА: Папка данных должна начинаться с / без пробелов и запятых.</string>
+    <string name="log_err_not_installed">ОШИБКА: Witcher 3 Native (%1$s) не установлен.</string>
+    <string name="log_err_run_setup_first">ОШИБКА: Сначала выполните «Настроить файлы игры» (%1$s).</string>
+    <string name="log_err_picker_open">ОШИБКА: Не удалось открыть выбор папки: %1$s</string>
+    <string name="log_launching">Запуск с LARECOMP_DATA_ROOT=%1$s</string>
+    <string name="log_err_launch_failed">ОШИБКА: Не удалось запустить: %1$s</string>
+
+    <string name="toast_setup_complete">Настройка завершена!</string>
+    <string name="toast_setup_failed">Ошибка настройки: %1$s</string>
+    <string name="toast_install_first">Сначала установите Witcher 3 Native.</string>
+    <string name="toast_run_setup_first">Сначала настройте файлы игры.</string>
+    <string name="toast_launch_failed">Ошибка запуска: %1$s</string>
+    <string name="toast_cannot_open_settings">Не удалось открыть настройки хранилища: %1$s</string>
+</resources>

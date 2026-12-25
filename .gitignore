@@ -1,0 +1,16 @@
+# Build outputs & packaged APKs
+build/
+dist/
+*.apk
+*.idsig
+
+# Local signing keys (NEVER commit)
+*.keystore
+*.jks
+
+# IDE / editor / OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

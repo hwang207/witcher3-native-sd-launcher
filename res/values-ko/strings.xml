@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_configure_short">설정</string>
+    <string name="shortcut_configure_long">런처 설정 열기</string>
+
+    <string name="header_title">Witcher 3 Native SD Launcher</string>
+    <string name="header_subtitle">SD 카드의 원하는 폴더에서 Witcher 3 Native 실행</string>
+
+    <string name="banner_launching">Witcher 3 Native 실행 중…</string>
+    <string name="banner_autolaunch_countdown">1.2초 후 자동 실행…</string>
+    <string name="btn_cancel_configure">취소 / 설정</string>
+
+    <string name="section_status">상태</string>
+    <string name="section_folders">폴더</string>
+    <string name="section_actions">작업</string>
+    <string name="section_log">로그</string>
+
+    <string name="status_app_installed">Witcher 3 Native: 설치됨</string>
+    <string name="status_app_not_installed">Witcher 3 Native: 설치되지 않음 (%1$s)</string>
+    <string name="status_perm_granted">모든 파일 접근 권한: 허용됨</string>
+    <string name="status_perm_required">모든 파일 접근 권한: SD 카드 NSP 읽기에 필요</string>
+    <string name="btn_grant_perm">모든 파일 접근 권한 허용</string>
+
+    <string name="status_data_invalid">데이터 폴더가 잘못되었습니다 (/로 시작하고 공백이나 쉼표가 없어야 함)</string>
+    <string name="status_setup_pick_first">게임 설정: 먼저 폴더를 선택하세요</string>
+    <string name="status_setup_not_ready">게임 설정: 아직 설정되지 않았습니다.</string>
+    <string name="status_setup_missing_base">게임 설정: pkg.cfg에 기본 게임 항목이 없습니다.</string>
+    <string name="status_setup_read_error">게임 설정: pkg.cfg를 읽을 수 없음: %1$s</string>
+    <string name="status_setup_ready">게임 설정: 준비됨 (%1$s: %2$s)</string>
+    <string name="status_part_configured">설정됨</string>
+    <string name="status_part_base">본편</string>
+    <string name="status_part_update">업데이트</string>
+    <string name="status_part_dlc">DLC %1$d개</string>
+    <string name="status_part_lossless">Lossless.dll</string>
+    <string name="status_missing_nsp_warn">경고: 현재 NSP 경로 %1$d개에 접근할 수 없습니다</string>
+
+    <string name="label_nsp_folder">NSP 및 키 폴더</string>
+    <string name="nsp_not_selected">(선택 안 됨)</string>
+    <string name="btn_pick_folder">폴더 선택 (SD 카드 / 저장소)</string>
+    <string name="btn_edit_path">경로 편집</string>
+    <string name="label_data_folder">데이터 폴더 (LARECOMP_DATA_ROOT)</string>
+    <string name="hint_data_folder">약 50 MB 저장 (exefs, pkg.cfg, 세이브). 공백이나 쉼표 사용 불가.</string>
+
+    <string name="btn_setup">게임 파일 설정</string>
+    <string name="btn_setting_up">설정 중…</string>
+    <string name="btn_launch">Witcher 3 Native 실행</string>
+    <string name="cb_autolaunch">앱 열 때 자동 실행 (아이콘 길게 누르기 → 설정으로 변경)</string>
+
+    <string name="dialog_edit_nsp_title">NSP 및 키 폴더 경로 입력</string>
+    <string name="btn_save">저장</string>
+    <string name="btn_cancel">취소</string>
+
+    <string name="log_initial">준비 완료. .nsp 파일과 prod.keys가 있는 폴더를 선택하세요.\n</string>
+    <string name="log_autolaunch_cancelled">자동 실행이 취소되었습니다.</string>
+    <string name="log_picked_docid">선택된 URI docId: %1$s</string>
+    <string name="log_resolve_failed">오류: 파일 경로를 확인할 수 없습니다. \'경로 편집\'으로 직접 입력하세요.</string>
+    <string name="log_nsp_set">NSP 폴더 설정됨: %1$s</string>
+    <string name="log_data_defaulted">데이터 폴더 기본값: %1$s</string>
+    <string name="log_setup_start">--- 설정 시작 ---</string>
+    <string name="log_setup_err">오류: %1$s</string>
+    <string name="log_err_grant_perm">오류: 먼저 모든 파일 접근 권한을 허용하세요.</string>
+    <string name="log_err_pick_folder">오류: 먼저 NSP 및 키 폴더를 선택하세요.</string>
+    <string name="log_err_data_invalid">오류: 데이터 폴더는 /로 시작하고 공백이나 쉼표를 포함할 수 없습니다.</string>
+    <string name="log_err_not_installed">오류: Witcher 3 Native (%1$s)가 설치되어 있지 않습니다.</string>
+    <string name="log_err_run_setup_first">오류: 먼저 \'게임 파일 설정\'을 실행하세요 (%1$s).</string>
+    <string name="log_err_picker_open">오류: 폴더 선택기를 열 수 없음: %1$s</string>
+    <string name="log_launching">LARECOMP_DATA_ROOT=%1$s로 실행 중</string>
+    <string name="log_err_launch_failed">오류: 실행 실패: %1$s</string>
+
+    <string name="toast_setup_complete">설정 완료!</string>
+    <string name="toast_setup_failed">설정 실패: %1$s</string>
+    <string name="toast_install_first">먼저 Witcher 3 Native를 설치하세요.</string>
+    <string name="toast_run_setup_first">먼저 게임 파일 설정을 실행하세요.</string>
+    <string name="toast_launch_failed">실행 실패: %1$s</string>
+    <string name="toast_cannot_open_settings">저장소 설정을 열 수 없음: %1$s</string>
+</resources>

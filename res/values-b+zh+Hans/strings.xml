@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_configure_short">配置</string>
+    <string name="shortcut_configure_long">打开启动器设置</string>
+
+    <string name="header_title">Witcher 3 Native SD 启动器</string>
+    <string name="header_subtitle">从任意 SD 卡目录启动 Witcher 3 Native</string>
+
+    <string name="banner_launching">正在启动 Witcher 3 Native…</string>
+    <string name="banner_autolaunch_countdown">1.2 秒后自动启动…</string>
+    <string name="btn_cancel_configure">取消 / 配置</string>
+
+    <string name="section_status">状态</string>
+    <string name="section_folders">目录</string>
+    <string name="section_actions">操作</string>
+    <string name="section_log">日志</string>
+
+    <string name="status_app_installed">Witcher 3 Native：已安装</string>
+    <string name="status_app_not_installed">Witcher 3 Native：未安装 (%1$s)</string>
+    <string name="status_perm_granted">所有文件访问权限：已授予</string>
+    <string name="status_perm_required">所有文件访问权限：读取 SD 卡 NSP 需要此权限</string>
+    <string name="btn_grant_perm">授予所有文件访问权限</string>
+
+    <string name="status_data_invalid">数据目录无效（必须以 / 开头，且不能包含空格或逗号）</string>
+    <string name="status_setup_pick_first">游戏配置：请先选择目录</string>
+    <string name="status_setup_not_ready">游戏配置：尚未配置。</string>
+    <string name="status_setup_missing_base">游戏配置：pkg.cfg 缺少本体条目。</string>
+    <string name="status_setup_read_error">游戏配置：无法读取 pkg.cfg：%1$s</string>
+    <string name="status_setup_ready">游戏配置：就绪（%1$s：%2$s）</string>
+    <string name="status_part_configured">已配置</string>
+    <string name="status_part_base">本体</string>
+    <string name="status_part_update">更新</string>
+    <string name="status_part_dlc">%1$d 个 DLC</string>
+    <string name="status_part_lossless">Lossless.dll</string>
+    <string name="status_missing_nsp_warn">警告：%1$d 个 NSP 路径当前无法访问</string>
+
+    <string name="label_nsp_folder">NSP 与密钥目录</string>
+    <string name="nsp_not_selected">（未选择）</string>
+    <string name="btn_pick_folder">选择目录（SD 卡 / 存储）</string>
+    <string name="btn_edit_path">编辑路径</string>
+    <string name="label_data_folder">数据目录（LARECOMP_DATA_ROOT）</string>
+    <string name="hint_data_folder">存放约 50 MB（exefs、pkg.cfg、存档）。路径不能包含空格或逗号。</string>
+
+    <string name="btn_setup">配置游戏文件</string>
+    <string name="btn_setting_up">正在配置…</string>
+    <string name="btn_launch">启动 Witcher 3 Native</string>
+    <string name="cb_autolaunch">打开时自动启动游戏（长按图标 → 配置 可进入设置）</string>
+
+    <string name="dialog_edit_nsp_title">输入 NSP 与密钥目录路径</string>
+    <string name="btn_save">保存</string>
+    <string name="btn_cancel">取消</string>
+
+    <string name="log_initial">已就绪。请选择包含 .nsp 文件和 prod.keys 的目录。\n</string>
+    <string name="log_autolaunch_cancelled">已取消自动启动。</string>
+    <string name="log_picked_docid">已选择 URI docId：%1$s</string>
+    <string name="log_resolve_failed">错误：无法解析文件系统路径，请点击“编辑路径”手动输入。</string>
+    <string name="log_nsp_set">NSP 目录已设为：%1$s</string>
+    <string name="log_data_defaulted">数据目录默认设为：%1$s</string>
+    <string name="log_setup_start">--- 开始配置 ---</string>
+    <string name="log_setup_err">错误：%1$s</string>
+    <string name="log_err_grant_perm">错误：请先授予所有文件访问权限。</string>
+    <string name="log_err_pick_folder">错误：请先选择 NSP 与密钥目录。</string>
+    <string name="log_err_data_invalid">错误：数据目录必须以 / 开头，且不能包含空格或逗号。</string>
+    <string name="log_err_not_installed">错误：未安装 Witcher 3 Native (%1$s)。</string>
+    <string name="log_err_run_setup_first">错误：请先运行“配置游戏文件”（%1$s）。</string>
+    <string name="log_err_picker_open">错误：无法打开目录选择器：%1$s</string>
+    <string name="log_launching">正在使用 LARECOMP_DATA_ROOT=%1$s 启动</string>
+    <string name="log_err_launch_failed">错误：启动失败：%1$s</string>
+
+    <string name="toast_setup_complete">配置完成！</string>
+    <string name="toast_setup_failed">配置失败：%1$s</string>
+    <string name="toast_install_first">请先安装 Witcher 3 Native。</string>
+    <string name="toast_run_setup_first">请先运行“配置游戏文件”。</string>
+    <string name="toast_launch_failed">启动失败：%1$s</string>
+    <string name="toast_cannot_open_settings">无法打开存储设置：%1$s</string>
+</resources>

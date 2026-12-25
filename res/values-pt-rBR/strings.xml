@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_configure_short">Configurar</string>
+    <string name="shortcut_configure_long">Abrir configurações do inicializador</string>
+
+    <string name="header_title">Witcher 3 Native SD Launcher</string>
+    <string name="header_subtitle">Inicie Witcher 3 Native de qualquer pasta do cartão SD</string>
+
+    <string name="banner_launching">Iniciando Witcher 3 Native…</string>
+    <string name="banner_autolaunch_countdown">Iniciando automaticamente em 1,2 s…</string>
+    <string name="btn_cancel_configure">Cancelar / Configurar</string>
+
+    <string name="section_status">STATUS</string>
+    <string name="section_folders">PASTAS</string>
+    <string name="section_actions">AÇÕES</string>
+    <string name="section_log">REGISTRO</string>
+
+    <string name="status_app_installed">Witcher 3 Native: Instalado</string>
+    <string name="status_app_not_installed">Witcher 3 Native: Não instalado (%1$s)</string>
+    <string name="status_perm_granted">Acesso a todos os arquivos: Concedido</string>
+    <string name="status_perm_required">Acesso a todos os arquivos: Necessário para ler NSPs no SD</string>
+    <string name="btn_grant_perm">Conceder acesso a todos os arquivos</string>
+
+    <string name="status_data_invalid">Pasta de dados inválida (deve começar com /, sem espaços nem vírgulas)</string>
+    <string name="status_setup_pick_first">Configuração: Escolha uma pasta primeiro</string>
+    <string name="status_setup_not_ready">Configuração: Ainda não configurado.</string>
+    <string name="status_setup_missing_base">Configuração: entrada do jogo base ausente no pkg.cfg.</string>
+    <string name="status_setup_read_error">Configuração: Não foi possível ler pkg.cfg: %1$s</string>
+    <string name="status_setup_ready">Configuração: Pronto (%1$s: %2$s)</string>
+    <string name="status_part_configured">configurado</string>
+    <string name="status_part_base">base</string>
+    <string name="status_part_update">atualização</string>
+    <string name="status_part_dlc">%1$d DLC</string>
+    <string name="status_part_lossless">Lossless.dll</string>
+    <string name="status_missing_nsp_warn">AVISO: %1$d caminho(s) NSP inacessível(is) no momento</string>
+
+    <string name="label_nsp_folder">Pasta de NSP e chaves</string>
+    <string name="nsp_not_selected">(não selecionada)</string>
+    <string name="btn_pick_folder">Escolher pasta (SD / Armazenamento)</string>
+    <string name="btn_edit_path">Editar caminho</string>
+    <string name="label_data_folder">Pasta de dados (LARECOMP_DATA_ROOT)</string>
+    <string name="hint_data_folder">Armazena ~50 MB (exefs, pkg.cfg, saves). Sem espaços nem vírgulas.</string>
+
+    <string name="btn_setup">Configurar arquivos do jogo</string>
+    <string name="btn_setting_up">Configurando…</string>
+    <string name="btn_launch">Iniciar Witcher 3 Native</string>
+    <string name="cb_autolaunch">Iniciar automaticamente ao abrir (segure o ícone → Configurar)</string>
+
+    <string name="dialog_edit_nsp_title">Digite o caminho da pasta de NSP e chaves</string>
+    <string name="btn_save">Salvar</string>
+    <string name="btn_cancel">Cancelar</string>
+
+    <string name="log_initial">Pronto. Escolha a pasta com seus arquivos .nsp e prod.keys.\n</string>
+    <string name="log_autolaunch_cancelled">Início automático cancelado.</string>
+    <string name="log_picked_docid">URI docId selecionado: %1$s</string>
+    <string name="log_resolve_failed">ERRO: Não foi possível resolver o caminho. Use Editar caminho.</string>
+    <string name="log_nsp_set">Pasta NSP definida como: %1$s</string>
+    <string name="log_data_defaulted">Pasta de dados padrão: %1$s</string>
+    <string name="log_setup_start">--- Iniciando configuração ---</string>
+    <string name="log_setup_err">ERRO: %1$s</string>
+    <string name="log_err_grant_perm">ERRO: Conceda primeiro o acesso a todos os arquivos.</string>
+    <string name="log_err_pick_folder">ERRO: Escolha primeiro uma pasta de NSP e chaves.</string>
+    <string name="log_err_data_invalid">ERRO: A pasta de dados deve começar com / sem espaços nem vírgulas.</string>
+    <string name="log_err_not_installed">ERRO: Witcher 3 Native (%1$s) não está instalado.</string>
+    <string name="log_err_run_setup_first">ERRO: Execute primeiro \'Configurar arquivos do jogo\' (%1$s).</string>
+    <string name="log_err_picker_open">ERRO: Não foi possível abrir o seletor de pastas: %1$s</string>
+    <string name="log_launching">Iniciando com LARECOMP_DATA_ROOT=%1$s</string>
+    <string name="log_err_launch_failed">ERRO: Falha ao iniciar: %1$s</string>
+
+    <string name="toast_setup_complete">Configuração concluída!</string>
+    <string name="toast_setup_failed">Falha na configuração: %1$s</string>
+    <string name="toast_install_first">Instale o Witcher 3 Native primeiro.</string>
+    <string name="toast_run_setup_first">Configure os arquivos do jogo primeiro.</string>
+    <string name="toast_launch_failed">Falha ao iniciar: %1$s</string>
+    <string name="toast_cannot_open_settings">Não foi possível abrir as configurações de armazenamento: %1$s</string>
+</resources>

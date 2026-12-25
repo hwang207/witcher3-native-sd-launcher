@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_configure_short">Configurer</string>
+    <string name="shortcut_configure_long">Ouvrir les paramètres du lanceur</string>
+
+    <string name="header_title">Witcher 3 Native SD Launcher</string>
+    <string name="header_subtitle">Lancer Witcher 3 Native depuis n\'importe quel dossier de la carte SD</string>
+
+    <string name="banner_launching">Lancement de Witcher 3 Native…</string>
+    <string name="banner_autolaunch_countdown">Lancement automatique dans 1,2 s…</string>
+    <string name="btn_cancel_configure">Annuler / Configurer</string>
+
+    <string name="section_status">STATUT</string>
+    <string name="section_folders">DOSSIERS</string>
+    <string name="section_actions">ACTIONS</string>
+    <string name="section_log">JOURNAL</string>
+
+    <string name="status_app_installed">Witcher 3 Native : Installé</string>
+    <string name="status_app_not_installed">Witcher 3 Native : Non installé (%1$s)</string>
+    <string name="status_perm_granted">Accès à tous les fichiers : Accordé</string>
+    <string name="status_perm_required">Accès à tous les fichiers : Requis pour lire les NSP sur SD</string>
+    <string name="btn_grant_perm">Autoriser l\'accès à tous les fichiers</string>
+
+    <string name="status_data_invalid">Dossier de données invalide (doit commencer par /, sans espace ni virgule)</string>
+    <string name="status_setup_pick_first">Configuration : Choisissez d\'abord un dossier</string>
+    <string name="status_setup_not_ready">Configuration : Pas encore configuré.</string>
+    <string name="status_setup_missing_base">Configuration : jeu de base manquant dans pkg.cfg.</string>
+    <string name="status_setup_read_error">Configuration : Impossible de lire pkg.cfg : %1$s</string>
+    <string name="status_setup_ready">Configuration : Prêt (%1$s : %2$s)</string>
+    <string name="status_part_configured">configuré</string>
+    <string name="status_part_base">base</string>
+    <string name="status_part_update">mise à jour</string>
+    <string name="status_part_dlc">%1$d DLC</string>
+    <string name="status_part_lossless">Lossless.dll</string>
+    <string name="status_missing_nsp_warn">AVERTISSEMENT : %1$d chemin(s) NSP actuellement inaccessible(s)</string>
+
+    <string name="label_nsp_folder">Dossier NSP et clés</string>
+    <string name="nsp_not_selected">(non sélectionné)</string>
+    <string name="btn_pick_folder">Choisir un dossier (SD / Stockage)</string>
+    <string name="btn_edit_path">Modifier le chemin</string>
+    <string name="label_data_folder">Dossier de données (LARECOMP_DATA_ROOT)</string>
+    <string name="hint_data_folder">Stocke ~50 Mo (exefs, pkg.cfg, sauvegardes). Sans espaces ni virgules.</string>
+
+    <string name="btn_setup">Configurer les fichiers du jeu</string>
+    <string name="btn_setting_up">Configuration…</string>
+    <string name="btn_launch">Lancer Witcher 3 Native</string>
+    <string name="cb_autolaunch">Lancer automatiquement à l\'ouverture (appui long sur l\'icône → Configurer)</string>
+
+    <string name="dialog_edit_nsp_title">Saisir le chemin du dossier NSP et clés</string>
+    <string name="btn_save">Enregistrer</string>
+    <string name="btn_cancel">Annuler</string>
+
+    <string name="log_initial">Prêt. Choisissez le dossier contenant vos fichiers .nsp et prod.keys.\n</string>
+    <string name="log_autolaunch_cancelled">Lancement automatique annulé.</string>
+    <string name="log_picked_docid">URI docId sélectionné : %1$s</string>
+    <string name="log_resolve_failed">ERREUR : Impossible de résoudre le chemin. Utilisez Modifier le chemin.</string>
+    <string name="log_nsp_set">Dossier NSP défini sur : %1$s</string>
+    <string name="log_data_defaulted">Dossier de données par défaut : %1$s</string>
+    <string name="log_setup_start">--- Début de la configuration ---</string>
+    <string name="log_setup_err">ERREUR : %1$s</string>
+    <string name="log_err_grant_perm">ERREUR : Accordez d\'abord l\'accès à tous les fichiers.</string>
+    <string name="log_err_pick_folder">ERREUR : Choisissez d\'abord un dossier NSP et clés.</string>
+    <string name="log_err_data_invalid">ERREUR : Le dossier de données doit commencer par / sans espace ni virgule.</string>
+    <string name="log_err_not_installed">ERREUR : Witcher 3 Native (%1$s) n\'est pas installé.</string>
+    <string name="log_err_run_setup_first">ERREUR : Exécutez d\'abord « Configurer les fichiers du jeu » (%1$s).</string>
+    <string name="log_err_picker_open">ERREUR : Impossible d\'ouvrir le sélecteur de dossier : %1$s</string>
+    <string name="log_launching">Lancement avec LARECOMP_DATA_ROOT=%1$s</string>
+    <string name="log_err_launch_failed">ERREUR : Échec du lancement : %1$s</string>
+
+    <string name="toast_setup_complete">Configuration terminée !</string>
+    <string name="toast_setup_failed">Échec de la configuration : %1$s</string>
+    <string name="toast_install_first">Installez d\'abord Witcher 3 Native.</string>
+    <string name="toast_run_setup_first">Configurez d\'abord les fichiers du jeu.</string>
+    <string name="toast_launch_failed">Échec du lancement : %1$s</string>
+    <string name="toast_cannot_open_settings">Impossible d\'ouvrir les paramètres de stockage : %1$s</string>
+</resources>

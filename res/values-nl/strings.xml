@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_configure_short">Configureren</string>
+    <string name="shortcut_configure_long">Launcher-instellingen openen</string>
+
+    <string name="header_title">Witcher 3 Native SD Launcher</string>
+    <string name="header_subtitle">Start Witcher 3 Native vanuit elke map op de SD-kaart</string>
+
+    <string name="banner_launching">Witcher 3 Native wordt gestart…</string>
+    <string name="banner_autolaunch_countdown">Automatisch starten over 1,2 s…</string>
+    <string name="btn_cancel_configure">Annuleren / Configureren</string>
+
+    <string name="section_status">STATUS</string>
+    <string name="section_folders">MAPPEN</string>
+    <string name="section_actions">ACTIES</string>
+    <string name="section_log">LOGBOEK</string>
+
+    <string name="status_app_installed">Witcher 3 Native: Geïnstalleerd</string>
+    <string name="status_app_not_installed">Witcher 3 Native: Niet geïnstalleerd (%1$s)</string>
+    <string name="status_perm_granted">Toegang tot alle bestanden: Verleend</string>
+    <string name="status_perm_required">Toegang tot alle bestanden: Vereist om NSP\'s op SD te lezen</string>
+    <string name="btn_grant_perm">Toegang tot alle bestanden verlenen</string>
+
+    <string name="status_data_invalid">Gegevensmap ongeldig (moet beginnen met /, geen spaties of komma\'s)</string>
+    <string name="status_setup_pick_first">Spelinstelling: Kies eerst een map</string>
+    <string name="status_setup_not_ready">Spelinstelling: Nog niet ingesteld.</string>
+    <string name="status_setup_missing_base">Spelinstelling: basisspel ontbreekt in pkg.cfg.</string>
+    <string name="status_setup_read_error">Spelinstelling: Kan pkg.cfg niet lezen: %1$s</string>
+    <string name="status_setup_ready">Spelinstelling: Gereed (%1$s: %2$s)</string>
+    <string name="status_part_configured">geconfigureerd</string>
+    <string name="status_part_base">basis</string>
+    <string name="status_part_update">update</string>
+    <string name="status_part_dlc">%1$d DLC</string>
+    <string name="status_part_lossless">Lossless.dll</string>
+    <string name="status_missing_nsp_warn">WAARSCHUWING: %1$d NSP-pad(en) momenteel niet bereikbaar</string>
+
+    <string name="label_nsp_folder">NSP- &amp; sleutelsmap</string>
+    <string name="nsp_not_selected">(niet geselecteerd)</string>
+    <string name="btn_pick_folder">Map kiezen (SD-kaart / Opslag)</string>
+    <string name="btn_edit_path">Pad bewerken</string>
+    <string name="label_data_folder">Gegevensmap (LARECOMP_DATA_ROOT)</string>
+    <string name="hint_data_folder">Slaat ~50 MB op (exefs, pkg.cfg, opslagen). Geen spaties of komma\'s.</string>
+
+    <string name="btn_setup">Spelbestanden instellen</string>
+    <string name="btn_setting_up">Bezig met instellen…</string>
+    <string name="btn_launch">Witcher 3 Native starten</string>
+    <string name="cb_autolaunch">Automatisch starten bij openen (pictogram ingedrukt houden → Configureren)</string>
+
+    <string name="dialog_edit_nsp_title">Voer pad naar NSP- &amp; sleutelsmap in</string>
+    <string name="btn_save">Opslaan</string>
+    <string name="btn_cancel">Annuleren</string>
+
+    <string name="log_initial">Gereed. Kies de map met je .nsp-bestanden en prod.keys.\n</string>
+    <string name="log_autolaunch_cancelled">Automatisch starten geannuleerd.</string>
+    <string name="log_picked_docid">Gekozen URI docId: %1$s</string>
+    <string name="log_resolve_failed">FOUT: Kan bestandspad niet bepalen. Gebruik Pad bewerken.</string>
+    <string name="log_nsp_set">NSP-map ingesteld op: %1$s</string>
+    <string name="log_data_defaulted">Standaard gegevensmap: %1$s</string>
+    <string name="log_setup_start">--- Instellen gestart ---</string>
+    <string name="log_setup_err">FOUT: %1$s</string>
+    <string name="log_err_grant_perm">FOUT: Verleen eerst toegang tot alle bestanden.</string>
+    <string name="log_err_pick_folder">FOUT: Kies eerst een NSP- &amp; sleutelsmap.</string>
+    <string name="log_err_data_invalid">FOUT: Gegevensmap moet beginnen met / zonder spaties of komma\'s.</string>
+    <string name="log_err_not_installed">FOUT: Witcher 3 Native (%1$s) is niet geïnstalleerd.</string>
+    <string name="log_err_run_setup_first">FOUT: Voer eerst \'Spelbestanden instellen\' uit (%1$s).</string>
+    <string name="log_err_picker_open">FOUT: Kan mapkiezer niet openen: %1$s</string>
+    <string name="log_launching">Starten met LARECOMP_DATA_ROOT=%1$s</string>
+    <string name="log_err_launch_failed">FOUT: Starten mislukt: %1$s</string>
+
+    <string name="toast_setup_complete">Instellen voltooid!</string>
+    <string name="toast_setup_failed">Instellen mislukt: %1$s</string>
+    <string name="toast_install_first">Installeer eerst Witcher 3 Native.</string>
+    <string name="toast_run_setup_first">Stel eerst de spelbestanden in.</string>
+    <string name="toast_launch_failed">Starten mislukt: %1$s</string>
+    <string name="toast_cannot_open_settings">Kan opslaginstellingen niet openen: %1$s</string>
+</resources>
